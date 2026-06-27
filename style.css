@@ -1,0 +1,510 @@
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: sans-serif;
+    }
+
+    nav{
+        background-color: rgb(0,0,0,0.3);
+        display: flex;/*it converts block elements to inline elements(side by side) of a parent*/
+        justify-content: space-between;/*it provide's space b/w the elements of the nav tag*/
+        align-items: center;/*all the elements inside the nav tag comes vertically center*/
+        padding: 1rem;
+        position: fixed;
+        width: 100%;
+    }
+
+    .navlinks ul{
+        display: flex;
+        list-style: none;
+        gap: 2rem;/*1rem = 16px*/
+    }
+
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    .header-home{
+        background: url(./assect/images/app-link-background.svg) no-repeat center/cover;
+        height: 100vh;/* Viweport Height */
+        color: white;
+        text-align: center;
+        align-content: center;
+        
+        h1{
+            font-size: 4.5rem;
+            font-family: cursive;
+            margin-bottom: 2rem;   
+        }
+        #ios-store{
+        height: 3.5rem;   
+        }
+        .store-icons{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 2rem;
+        }
+
+    }
+
+    /* home page feature section code*/
+    .features{
+        text-align: center;
+        min-height: 100vh;
+        align-content: center;
+        padding: 0 2rem;/* padding: topbottom=0; leftright=*/
+        h1{
+            font-size: 4.5rem;
+            margin-bottom: 4rem;
+        }
+    }
+    .inner-features{
+        display: flex;
+        justify-content: space-between;
+        gap: 3rem;
+        text-align: center;
+
+    }
+    /* banner1 */
+    .banner1{
+        background: url(./assect/images/banner-1.webp) no-repeat center/cover;
+        height: 100vh;
+        text-align: center;
+        align-content: center;
+        h1{
+            font-size: 4rem;
+            color: white;
+            font-family: cursive;
+        }
+    }
+    /* banner2 */
+    .banner2{
+        background: url(./assect/images/banner-2.webp) no-repeat center/cover;
+        height: 100vh;
+        text-align: center;
+        align-content: center;
+        padding: 0 2rem;
+        h1{
+            font-size: 5rem;
+            color: white;
+            font-family: cursive;
+            margin-bottom: 10rem;
+        }
+
+        button{
+            background-color: transparent;
+            font-size: 2rem;
+            color: white;
+            border: 2px solid white;
+            padding: 2rem;
+            border-radius: 50px;
+        }
+    }
+    /* footer-home*/
+    .footer-home{
+        height: 100vh;/*viewport heigh*/
+        align-content: center;
+        h1{
+            text-align: center;
+            font-size: 4rem;
+            margin-bottom: 3rem;
+        }
+        .footer-main{
+            display: grid;/* convert inline to bloks */
+            grid-template-columns: 1fr 1fr 2fr;
+            gap: 3rem;
+            justify-content: center;
+            padding: 0 3rem;
+            line-height: 2rem;
+        }
+       
+        a{
+            color: red;
+            list-style: radial-gradient(center);
+            
+        }
+    
+        .social-icons ul{
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        h3{
+            margin-bottom: 2rem;
+        }
+        .send-mail input{
+            padding: 1rem 2rem;
+            width: 100%;
+            border-radius: 30px;
+            border: 1px solid gray;
+        }
+        .send-mail img{
+            height: 3.4rem;
+            position: absolute; 
+            right: 0px;   
+        }
+        .send-mail{
+            position: relative;
+            width: 60%;
+            padding: 1rem;
+        }
+    }
+    .logos{
+        text-align: center;
+        margin: 1rem 0;
+    }
+    .footer-end{
+        text-align: center;
+        font-size: 13px;
+        color: white;
+        background: linear-gradient(to right, violet,hotpink);
+        padding: 1rem;
+    }
+    
+/*Baner3 for adout page*/
+.banner3{
+    background: url(./assect/images/banner.webp) no-repeat center/cover;
+    height: 100vh;
+    text-align: center;
+    color: white;
+    align-content: center;
+    h1{
+        font-family: cursive;
+        font-size: 4.5rem;
+        margin-bottom: 4rem;
+        text-align: left;
+        padding-left: 3rem;
+    }
+}
+    .class-main{
+    display: flex;
+    margin-top: 4rem;
+    padding: 0 1fr;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 3.6rem;
+    font-size: 1.6rem;
+    padding-left: 2rem;
+    padding-right: 5rem;
+    color: #666;
+    margin-left: 7rem;
+    
+}
+
+.class-mains{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    margin-top: 2rem;
+    align-items: center;
+    font-size: 2rem;
+    padding-right: 5rem;
+    padding-left: 9rem;
+    color: #666;
+    img{
+        height: 500px;
+        width: 800px;
+        padding-right: 8rem;
+    }
+}
+.main-classes{
+    display: flex;
+    justify-content: space-between;
+    align-content: center;
+    align-items: center;
+    padding-right: 8rem;
+    font-size: 1.5rem;
+    font-family: "Open Sans", sans-serif;
+    color: #666;
+    img{
+        height: 500px;
+        width: 800px;
+        padding-left: 8rem;
+    }
+}
+
+.footer-main{
+    display: flex;
+    margin-top: 4rem;
+    font-size: 1.5rem;
+    margin-bottom: 4rem;
+
+}
+.footer-main ul{
+    display: grid;
+    grid-template-columns: 1fr 1fr 2fr;
+    list-style: none;
+     
+}
+.main-list ul{
+    display: flex;
+    margin-right: 6rem;
+    gap: 2rem;
+}
+
+.banner4{
+    background: url(./assect/images/banner24.webp) no-repeat center/cover;
+}
+
+
+
+/* Home page mobile responsive code*/
+@media(min-width:1px) and (max-width:576px){
+    /* changes */
+    .logo img{
+        height: 3rem;
+    }
+    nav{
+        flex-direction: column;
+        gap: 2rem;
+
+         .navlinks a{
+        font-size: 1.5rem;
+    }
+    }
+    .features{
+        padding: 1rem 0;
+    }
+    .inner-features{
+        flex-direction: column;
+
+    }
+    .footer-home{
+        .footer-main{
+            grid-template-columns: 1fr;
+
+        h3{
+            font-size: 2rem;
+        }
+        .send-mail{
+            width: 100%;
+        }
+        }
+    }
+}
+
+.banner4{
+    background: url(./assect/images/banner24.webp) no-repeat center/cover;
+    height: 100vh;
+    .banner-img{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        align-content: center;
+        align-items: center;
+        text-align: center;
+        padding: 12rem;
+        margin-bottom: 2rem;
+        margin-right: 7rem;
+        gap: 4rem;
+        }
+}
+
+/* Banner5 for Franchise */
+.banner5{
+    background: url(./assect/images/franchise_playback.mp4) no-repeat center/cover;
+    position:relative;
+    z-index: 1rem;
+   h1{
+    z-index: 2rem;
+   }
+}
+/**/
+
+.franchise-home{
+            height: 100vh;
+            #background-video{
+                width: 100%;
+                object-fit: cover;
+                right: 0;
+                bottom: 0;
+            }
+            .content{
+                position: absolute;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                color: white;
+                text-align: center;
+                h1{
+                    font-size: 4rem;
+                    font-family:cursive;
+                    padding-right:0rem;
+                    font-weight: bolder;
+                    white-space: nowrap; 
+                    padding-bottom: 8rem;
+                }
+                h3{
+                    font-size: 1.5rem;
+                    font-weight: 700;
+                    margin-top:-7rem;
+                }
+                .apply-btn{
+                    background-color:hotpink;
+                    border-radius: 12px;
+                    margin-top: 4rem;
+                    cursor: pointer;
+                    border: none;
+                    color: white;
+                    height: 60px;
+                    width: 12rem;
+                }
+            }
+        }
+        .mission{
+            height: 100vh;
+            margin-top: 13rem;
+           
+            h1{
+                font-size: 2.5rem;
+                font-family:Arial, Helvetica, sans-serif;
+                margin-left: 33rem;
+            }
+            .p1{
+                margin-top: 2.5rem;
+                text-align: center;
+                padding-right:30rem;
+                font-size: 18px;
+                font-weight: 100;
+                color: #535050;
+                margin-left: 33rem;
+                
+            }
+             .p2{
+                margin-top: 2.5rem;
+                text-align: center;
+                padding-right:30rem;
+                 font-size: 18px;
+                font-weight: 100;
+                color: #535050;
+                margin-left: 33rem;
+              
+                
+            }
+            .line{
+                margin-top: 3rem;
+                width: 93%;
+                margin-left: 3rem;
+                height: 5px;
+                background-color: rgb(166, 120, 208);
+                border: 1px solid #ccc;
+            }
+            .benefits{
+                margin-top: 3rem;
+                font-size: 2rem;
+                font-family: Arial, Helvetica, sans-serif;
+                margin-left: 27rem;
+            }
+            .keyfeatures{
+                display: flex;
+                text-align: center;
+                margin-top: 4rem;
+                justify-content: space-around;
+                h3{
+                    font-weight: 100;
+                    margin-top: 1.5rem;
+                }
+                p{
+                    font-weight:lighter;
+                    margin-top: 1.5rem;
+                    font-size: small;
+                }
+                   
+                }
+                .apply{
+                    margin-top: 2.5rem;
+                    margin-left: 3.5rem;
+                    p{
+                         margin-left: 33.5rem;
+                          margin-top: 1rem;
+                    }
+                    .apply-grid{
+                        width: 60%;
+                        height: 35rem;
+                        margin-top: 5rem;
+                    }
+            }
+            
+            .french{
+                margin-top: 2rem;
+                .footerfrenc {
+                    display: flex;
+                    justify-content: space-around;
+                    margin-top: 2rem;
+                    
+                    .broch{
+                    display: flex;
+                    align-items: center;
+                   
+                }
+                .footer1{
+                     display: flex;
+                    align-items: center;
+                }
+                .footer3{
+                     display: flex;
+                     align-items: center;
+                }
+                }                            
+            }                           
+            }
+/* ================= FORM SECTION ================= */
+
+.form-card {
+    width: 420px;
+    margin: 60px auto;
+    padding: 30px;
+    background: #e9e9e9;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-card input,
+.form-card textarea {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #f3f3f3;
+    font-size: 14px;
+}
+
+.form-card textarea {
+    height: 80px;
+    resize: none;
+}
+
+.form-check {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.send-btn {
+    padding: 14px;
+    border: none;
+    border-radius: 25px;
+    background-color: #ff4b6e;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+.apply-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-top: 4rem;
+}
+
+.apply-grid {
+    width: 55%;
+}
+
+.form-card {
+    width: 400px;
+}
